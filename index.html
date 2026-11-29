@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VU LinkHub — Find people and link up</title>
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="bento-container">
+
+        <!-- C_BLOCK_HERO_START -->
+        <header class="card hero-card">
+            <p class="eyebrow">Vilnius University community</p>
+            <h1 class="site-title">VU <span class="accent">Link</span>Hub</h1>
+            <p class="hero-tagline">Share your links. Make new links.</p>
+            <p class="bio">
+                A directory for the whole VU community: students, teachers, administration and anyone who wants to join.
+                Every profile is a hub of links — GitHub, Steam, Spotify, Discord and more.
+                Find the people you want to link up with by role, skills, shared platforms or name.
+            </p>
+            <div class="hero-points">
+                <div class="hero-point">
+                    <img class="pixel-icon hero-icon" src="images/icons/globe.png" alt="">
+                    <div>
+                        <h2>Links</h2>
+                        <p>All of a person’s accounts, one click away.</p>
+                    </div>
+                </div>
+                <div class="hero-point">
+                    <img class="pixel-icon hero-icon" src="images/icons/network.png" alt="">
+                    <div>
+                        <h2>Connections</h2>
+                        <p>Find people at VU who share your interests or your playlist.</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- C_BLOCK_HERO_END -->
+        <!-- C_BLOCK_SEARCH_START -->
+        <section class="card search-card">
+            <h2>Find your next link</h2>
+            <p class="bio">Search by name, then narrow the list by role, skills and the accounts people share — the more filters, the closer the connection.</p>
+            <label class="search-field">
+                <span class="visually-hidden">Search users</span>
+                <img class="pixel-icon search-icon" src="images/icons/magnifier.png" alt="">
+                <input type="search" list="people" placeholder="Search by name" autocomplete="off">
+            </label>
+            <datalist id="people">
+                <option value="Student 1"></option>
+                <option value="Teacher 1"></option>
+                <option value="Student 2"></option>
+                <option value="Staff 1"></option>
+                <option value="Teacher 2"></option>
+                <option value="Member 1"></option>
+            </datalist>
+
+            <p class="filter-title">Role</p>
+            <div class="filters" role="group" aria-label="Filter by role">
+                <input type="checkbox" id="r-student" class="visually-hidden">
+                <label for="r-student" class="chip">Students</label>
+                <input type="checkbox" id="r-teacher" class="visually-hidden">
+                <label for="r-teacher" class="chip">Teachers</label>
+                <input type="checkbox" id="r-admin" class="visually-hidden">
+                <label for="r-admin" class="chip">Administration</label>
+                <input type="checkbox" id="r-member" class="visually-hidden">
+                <label for="r-member" class="chip">Community members</label>
+            </div>
+
+            <p class="filter-title">Skills</p>
+            <div class="filters" role="group" aria-label="Filter by skill">
+                <input type="checkbox" id="f-c" class="visually-hidden">
+                <label for="f-c" class="chip">C / C++</label>
+                <input type="checkbox" id="f-web" class="visually-hidden">
+                <label for="f-web" class="chip">Web</label>
+                <input type="checkbox" id="f-python" class="visually-hidden">
+                <label for="f-python" class="chip">Python</label>
+                <input type="checkbox" id="f-linux" class="visually-hidden">
+                <label for="f-linux" class="chip">Linux</label>
+                <input type="checkbox" id="f-design" class="visually-hidden">
+                <label for="f-design" class="chip">Design</label>
+            </div>
+
+            <p class="filter-title">Shares in profile</p>
+            <div class="filters" role="group" aria-label="Filter by shared accounts">
+                <input type="checkbox" id="p-steam" class="visually-hidden">
+                <label for="p-steam" class="chip">Steam</label>
+                <input type="checkbox" id="p-spotify" class="visually-hidden">
+                <label for="p-spotify" class="chip">Spotify</label>
+                <input type="checkbox" id="p-discord" class="visually-hidden">
+                <label for="p-discord" class="chip">Discord</label>
+                <input type="checkbox" id="p-twitch" class="visually-hidden">
+                <label for="p-twitch" class="chip">Twitch</label>
+            </div>
+
+            <div class="filters">
+                <a href="index.html" class="chip chip-clear">Clear all filters</a>
+            </div>
+        </section>
+        <!-- C_BLOCK_SEARCH_END -->
+        <!-- C_BLOCK_USERS_START -->
+        <a href="profile-1.html" class="card user-card t-c t-web t-linux p-steam p-discord r-student">
+            <div class="avatar avatar-sm"><img src="images/student-1.jpg" alt="" loading="lazy"></div>
+            <div class="link-details">
+                <h2>Student 1</h2>
+                <p>Student · CS · C, Linux, Web</p>
+            </div>
+            <span class="arrow">↗</span>
+        </a>
+
+        <div class="card user-card is-disabled t-python p-spotify r-teacher" aria-disabled="true" title="Profile coming soon">
+            <div class="avatar avatar-sm"><img src="images/student-2.jpg" alt="" loading="lazy"></div>
+            <div class="link-details">
+                <h2>Teacher 1</h2>
+                <p>Teacher · Informatics · Python, Data</p>
+            </div>
+            <span class="soon">Soon</span>
+        </div>
+
+        <div class="card user-card is-disabled t-linux p-steam p-spotify p-twitch r-student" aria-disabled="true" title="Profile coming soon">
+            <div class="avatar avatar-sm"><img src="images/student-3.jpg" alt="" loading="lazy"></div>
+            <div class="link-details">
+                <h2>Student 2</h2>
+                <p>Student · CS · Java, Algorithms</p>
+            </div>
+            <span class="soon">Soon</span>
+        </div>
+
+        <div class="card user-card is-disabled t-web t-design p-discord p-twitch r-admin" aria-disabled="true" title="Profile coming soon">
+            <div class="avatar avatar-sm"><img src="images/student-4.jpg" alt="" loading="lazy"></div>
+            <div class="link-details">
+                <h2>Staff 1</h2>
+                <p>Administration · UI, Figma</p>
+            </div>
+            <span class="soon">Soon</span>
+        </div>
+
+        <div class="card user-card is-disabled t-c t-linux p-spotify p-discord r-teacher" aria-disabled="true" title="Profile coming soon">
+            <div class="avatar avatar-sm"><img src="images/student-5.jpg" alt="" loading="lazy"></div>
+            <div class="link-details">
+                <h2>Teacher 2</h2>
+                <p>Teacher · C++, Embedded</p>
+            </div>
+            <span class="soon">Soon</span>
+        </div>
+
+        <div class="card user-card is-disabled t-web p-steam r-member" aria-disabled="true" title="Profile coming soon">
+            <div class="avatar avatar-sm"><img src="images/student-6.jpg" alt="" loading="lazy"></div>
+            <div class="link-details">
+                <h2>Member 1</h2>
+                <p>Community member · JS, React</p>
+            </div>
+            <span class="soon">Soon</span>
+        </div>
+
+        <!-- C_BLOCK_USERS_END -->
+
+    </main>
+
+    <!-- C_BLOCK_POSTS_START -->
+    <aside class="art-side" aria-label="Community posts">
+        <h2 class="posts-title">Posts</h2>
+        <button type="button" class="xp-window post-thumb" popovertarget="post-1" aria-label="Open post: Are you here?">
+            <span class="xp-titlebar"><span>hello.bmp</span><span class="xp-buttons"><i></i><i></i><i class="xp-close"></i></span></span>
+            <img src="images/art/art-1.jpg" alt="">
+        </button>
+        <button type="button" class="xp-window post-thumb" popovertarget="post-2" aria-label="Open post: A quiet place to work">
+            <span class="xp-titlebar"><span>aero.bmp</span><span class="xp-buttons"><i></i><i></i><i class="xp-close"></i></span></span>
+            <img src="images/art/art-2.jpg" alt="">
+        </button>
+        <div class="xp-window post-window" id="post-1" popover aria-labelledby="post-1-title">
+            <div class="xp-titlebar"><span>hello.bmp</span><button type="button" class="post-close" popovertarget="post-1" popovertargetaction="hide" aria-label="Close post">&times;</button></div>
+            <img src="images/art/art-1.jpg" alt="Pixel art desktop with fish, bubbles and a pop-up window">
+            <div class="post-body">
+                <h3 id="post-1-title">Are you here?</h3>
+                <p class="post-meta">Student 1 · Student</p>
+                <p>Looking for people from VU to play Warcraft III after lectures. Open my profile and write to me!</p>
+                <a class="chip post-link" href="profile-1.html">Open profile</a>
+            </div>
+        </div>
+        <div class="xp-window post-window" id="post-2" popover aria-labelledby="post-2-title">
+            <div class="xp-titlebar"><span>aero.bmp</span><button type="button" class="post-close" popovertarget="post-2" popovertargetaction="hide" aria-label="Close post">&times;</button></div>
+            <img src="images/art/art-2.jpg" alt="Pixel art room with a view of a park and a city">
+            <div class="post-body">
+                <h3 id="post-2-title">A quiet place to work</h3>
+                <p class="post-meta">Teacher 1 · Teacher</p>
+                <p>Sharing a picture that helps me focus. What does your favourite study or work spot look like?</p>
+            </div>
+        </div>
+    </aside>
+    <!-- C_BLOCK_POSTS_END -->
+
+    <footer class="footer">
+        <p>VU LinkHub • Generated with C & HTML/CSS • Vilnius University community</p>
+    </footer>
+
+</body>
+</html>
